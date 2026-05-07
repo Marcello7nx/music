@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Música com IA — Do Zero ao Lucro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#" class="nav-logo">Música<span>IA</span></a>
+    <ul class="nav-links">
+      <li><a href="#modulos">Módulos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="login.html">Entrar</a></li>
+    </ul>
+    <a href="#cadastro" class="nav-cta">Quero me inscrever</a>
+  </nav>
+
+  <!-- HERO + FORMULÁRIO -->
+  <section class="hero">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="hero-content">
+      <!-- Texto -->
+      <div class="hero-left">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Vagas abertas — turma 2025
+        </div>
+        <h1 class="hero-title">
+          Venda Música<br>
+          com <span class="accent">Inteligência</span><br>
+          <span class="gold">Artificial</span>
+        </h1>
+        <p class="hero-desc">
+          Aprenda a usar IA para criar letras e músicas completas — e vender elas com anúncios no Facebook. Tudo passo a passo, mesmo sem saber fazer música.
+        </p>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">+2.400</div>
+            <div class="hero-stat-label">Alunos ativos</div>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div>
+            <div class="hero-stat-num">4.9 ★</div>
+            <div class="hero-stat-label">Avaliação média</div>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div>
+            <div class="hero-stat-num">30 dias</div>
+            <div class="hero-stat-label">Garantia total</div>
+          </div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#cadastro" class="btn-primary">
+            Garantir minha vaga
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#modulos" class="btn-secondary">Ver os módulos</a>
+        </div>
+        <p class="guarantee-line">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Compra segura · Garantia de 30 dias ou dinheiro de volta
+        </p>
+      </div>
+
+      <!-- Formulário de cadastro -->
+      <div class="form-card" id="cadastro">
+        <div class="form-card-badge">🔥 Oferta por tempo limitado</div>
+        <h2 class="form-title">Criar minha conta</h2>
+        <p class="form-sub">Preencha abaixo e comece agora mesmo</p>
+
+        <form id="lead-form">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="maria@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="whatsapp">WhatsApp (com DDD)</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" />
+          </div>
+          <div class="form-group">
+            <label for="senha">Criar senha</label>
+            <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres" required minlength="6" />
+          </div>
+          <button type="submit" class="btn-form" id="btn-cadastro">
+            <span id="btn-cadastro-text">Criar minha conta grátis</span>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+
+        <div class="form-success" id="form-success">
+          <div class="form-success-icon">✅</div>
+          <h3>Conta criada!</h3>
+          <p>Redirecionando para o seu painel...</p>
+        </div>
+
+        <p class="form-privacy">
+          Já tem conta? <a href="login.html">Fazer login →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <div class="proof-bar">
+    <div class="proof-bar-inner">
+      <div class="proof-item"><span class="proof-item-icon">🤖</span> IA que escreve a letra pra você</div>
+      <div class="proof-item"><span class="proof-item-icon">🎵</span> IA que gera a música completa</div>
+      <div class="proof-item"><span class="proof-item-icon">📱</span> Facebook Ads passo a passo</div>
+      <div class="proof-item"><span class="proof-item-icon">♾️</span> Acesso vitalício</div>
+    </div>
+  </div>
+
+  <!-- MÓDULOS -->
+  <section class="section" id="modulos">
+    <span class="section-eyebrow">O que você aprende</span>
+    <h2 class="section-heading">3 módulos focados<br>no que realmente vende</h2>
+    <p class="section-desc">Você não precisa saber fazer música. A IA faz por você. Você aprende a comandar as ferramentas e a vender o resultado.</p>
+
+    <div class="modules-grid">
+      <div class="module-card">
+        <div class="module-icon">✍️</div>
+        <div class="module-num">Módulo 01</div>
+        <div class="module-title">IA para criar letras</div>
+        <p class="module-desc">Aprenda a usar ferramentas de IA como ChatGPT e Claude para escrever letras de músicas comerciais — do prompt certo ao resultado profissional.</p>
+      </div>
+      <div class="module-card">
+        <div class="module-icon">🎵</div>
+        <div class="module-num">Módulo 02</div>
+        <div class="module-title">IA para gerar músicas</div>
+        <p class="module-desc">Domine o Suno AI e o Udio para transformar qualquer letra em uma música completa, com voz, instrumentos e mixagem — sem tocar num instrumento.</p>
+      </div>
+      <div class="module-card">
+        <div class="module-icon">📣</div>
+        <div class="module-num">Módulo 03</div>
+        <div class="module-title">Facebook Ads para vender</div>
+        <p class="module-desc">Configure o Facebook Business Manager do zero, crie campanhas que vendem suas músicas e escale os resultados com estratégias de tráfego pago.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREÇO -->
+  <div class="price-section">
+    <div class="price-inner">
+      <div>
+        <span class="section-eyebrow">Investimento</span>
+        <h2 class="section-heading" style="margin-bottom:16px;">Tudo isso por<br>muito menos do<br>que você imagina</h2>
+        <p class="section-desc" style="margin-bottom:0;">Acesso vitalício, atualizações gratuitas e suporte direto — tudo incluso no valor abaixo.</p>
+      </div>
+      <div class="price-card">
+        <p class="price-was">De R$ 497</p>
+        <p class="price-label-sm">Por apenas</p>
+        <div class="price-value"><sup>R$</sup>197</div>
+        <p class="price-installment">ou 12x de R$ 19,90 no cartão</p>
+        <ul class="price-perks">
+          <li><span class="perk-check">✓</span> Módulo completo de letras com IA</li>
+          <li><span class="perk-check">✓</span> Módulo completo de músicas com IA</li>
+          <li><span class="perk-check">✓</span> Facebook Ads do zero ao avançado</li>
+          <li><span class="perk-check">✓</span> Acesso vitalício + atualizações</li>
+          <li><span class="perk-check">✓</span> Grupo VIP no WhatsApp</li>
+        </ul>
+        <a href="#cadastro" class="btn-primary" style="width:100%;justify-content:center;font-size:15px;padding:15px;">
+          Quero me matricular agora →
+        </a>
+        <div class="guarantee-badge">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Garantia de 30 dias. Não gostou, devolvemos 100% do valor.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <span class="section-eyebrow">Dúvidas</span>
+    <h2 class="section-heading" style="margin-bottom:40px;">Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">Preciso saber fazer música para participar? <span class="faq-icon">+</span></summary>
+        <p class="faq-a">Não! Esse é o ponto principal do curso. Você usa IA para criar a letra e a música — não precisa saber cantar, tocar ou produzir nada.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Qual IA vou usar para criar as músicas? <span class="faq-icon">+</span></summary>
+        <p class="faq-a">Ensinamos as principais ferramentas do mercado: ChatGPT e Claude para as letras, e Suno AI e Udio para gerar as músicas completas.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Por quanto tempo tenho acesso ao conteúdo? <span class="faq-icon">+</span></summary>
+        <p class="faq-a">Acesso vitalício! Incluindo todas as atualizações futuras sem nenhum custo adicional.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Preciso investir em anúncios para ter resultado? <span class="faq-icon">+</span></summary>
+        <p class="faq-a">Para vender com Facebook Ads sim, você vai precisar de uma verba de anúncios. Mas ensinamos como começar com pouco e escalar conforme os resultados aparecem.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Como funciona a garantia de 30 dias? <span class="faq-icon">+</span></summary>
+        <p class="faq-a">Se por qualquer motivo você não estiver satisfeito nos primeiros 30 dias, basta nos enviar um e-mail e devolvemos 100% do valor. Sem perguntas.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final-cta">
+    <div class="final-cta-inner">
+      <h2>Pronto para vender<br>música com IA?</h2>
+      <p>Mais de 2.400 alunos já começaram. Agora é a sua vez.</p>
+      <a href="#cadastro" class="btn-primary" style="font-size:17px;padding:18px 40px;display:inline-flex;">
+        Criar minha conta agora →
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 MúsicaIA. Todos os direitos reservados.</span>
+    <span style="display:flex;gap:24px;">
+      <a href="#">Política de privacidade</a>
+      <a href="#">Termos de uso</a>
+      <a href="#">Contato</a>
+    </span>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

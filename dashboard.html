@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — MúsicaIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a href="index.html" class="sidebar-logo">M<span>IA</span></a>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-tooltip="Início">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </a>
+      <a href="#" class="nav-item" data-tooltip="Módulos">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </a>
+      <a href="#" class="nav-item" data-tooltip="Meu progresso">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      </a>
+      <a href="#" class="nav-item" data-tooltip="Comunidade">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </a>
+      <a href="#" class="nav-item" data-tooltip="Certificado">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </a>
+    </nav>
+    <div class="sidebar-bottom">
+      <a href="#" class="nav-item" data-tooltip="Configurações">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </a>
+      <a href="login.html" class="nav-item nav-item--logout" data-tooltip="Sair" id="btn-sair">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="search-wrap">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Buscar aulas, módulos..." class="search-input" />
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button class="topbar-btn" aria-label="Notificações">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="notif-dot"></span>
+        </button>
+        <div class="user-avatar" id="user-avatar">?</div>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <div class="content">
+
+      <!-- BOAS-VINDAS -->
+      <section class="welcome-section">
+        <div class="welcome-text">
+          <h1 class="welcome-title" id="welcome-title">Olá! 👋</h1>
+          <p class="welcome-sub">Continue de onde parou — você está indo muito bem!</p>
+        </div>
+        <div class="progress-card">
+          <div class="progress-info">
+            <span class="progress-label">Progresso geral do curso</span>
+            <span class="progress-pct" id="progress-pct">0%</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="progress-meta-text">0 de 3 módulos concluídos</span>
+            <span>🔥 Bora começar!</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTINUAR ASSISTINDO -->
+      <section class="dash-section" id="section-continuar">
+        <div class="section-head">
+          <h2 class="section-title">Continuar assistindo</h2>
+        </div>
+        <div class="continue-cards">
+
+          <div class="continue-card" onclick="openModal('Escrevendo letras com ChatGPT', 'Módulo 01 — IA para criar letras')">
+            <div class="continue-thumb" style="background:linear-gradient(135deg,#0F6E56,#5DCAA5)">
+              <span>✍️</span>
+              <div class="continue-play">▶</div>
+              <div class="continue-progress-bar" style="width:40%"></div>
+            </div>
+            <div class="continue-body">
+              <span class="continue-module">Módulo 01 · IA para letras</span>
+              <h3 class="continue-title">Escrevendo letras com ChatGPT</h3>
+              <div class="continue-meta">40% concluído · Aula 2 de 5</div>
+              <span class="continue-cta">Continuar assistindo →</span>
+            </div>
+          </div>
+
+          <div class="continue-card" onclick="openModal('Gerando sua primeira música no Suno', 'Módulo 02 — IA para gerar músicas')">
+            <div class="continue-thumb" style="background:linear-gradient(135deg,#1a1230,#6B3FA0)">
+              <span>🎵</span>
+              <div class="continue-play">▶</div>
+              <div class="continue-progress-bar" style="width:10%"></div>
+            </div>
+            <div class="continue-body">
+              <span class="continue-module">Módulo 02 · IA para músicas</span>
+              <h3 class="continue-title">Gerando sua primeira música no Suno</h3>
+              <div class="continue-meta">10% concluído · Aula 1 de 6</div>
+              <span class="continue-cta">Continuar assistindo →</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MÓDULOS DO CURSO -->
+      <section class="dash-section">
+        <div class="section-head">
+          <h2 class="section-title">Módulos do curso</h2>
+        </div>
+        <div class="modules-list">
+
+          <!-- MÓDULO 01 -->
+          <div class="module-row" id="mod-1">
+            <div class="module-row-left">
+              <div class="module-row-icon" style="background:rgba(29,158,117,0.15)">✍️</div>
+              <div class="module-row-info">
+                <div class="module-row-num">Módulo 01</div>
+                <div class="module-row-title">IA para criar letras de música</div>
+                <div class="module-row-meta">5 aulas · 1h 10min</div>
+              </div>
+            </div>
+            <div class="module-row-right">
+              <span class="module-badge module-badge--progress">Em andamento</span>
+              <div class="mini-bar"><div class="mini-bar-fill" style="width:40%"></div></div>
+            </div>
+          </div>
+
+          <!-- MÓDULO 01 AULAS (expandível) -->
+          <div class="lessons-list" id="lessons-1">
+            <div class="lesson-item done" onclick="openModal('O que é prompt engineering para letras', 'Módulo 01 — Aula 1')">
+              <span class="lesson-check">✓</span>
+              <div class="lesson-info">
+                <div class="lesson-name">O que é prompt engineering para letras</div>
+                <div class="lesson-dur">12 min</div>
+              </div>
+              <span class="lesson-play-btn">▶</span>
+            </div>
+            <div class="lesson-item done" onclick="openModal('Escrevendo letras com ChatGPT', 'Módulo 01 — Aula 2')">
+              <span class="lesson-check">✓</span>
+              <div class="lesson-info">
+                <div class="lesson-name">Escrevendo letras com ChatGPT</div>
+                <div class="lesson-dur">18 min</div>
+              </div>
+              <span class="lesson-play-btn">▶</span>
+            </div>
+            <div class="lesson-item current" onclick="openModal('Usando o Claude para letras mais criativas', 'Módulo 01 — Aula 3')">
+              <span class="lesson-check current-dot">●</span>
+              <div class="lesson-info">
+                <div class="lesson-name">Usando o Claude para letras mais criativas</div>
+                <div class="lesson-dur">15 min · Assistindo</div>
+              </div>
+              <span class="lesson-play-btn">▶</span>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info">
+                <div class="lesson-name">Ajustando a letra para diferentes gêneros</div>
+                <div class="lesson-dur">14 min</div>
+              </div>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info">
+                <div class="lesson-name">Revisão e exportando a letra final</div>
+                <div class="lesson-dur">10 min</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MÓDULO 02 -->
+          <div class="module-row" id="mod-2">
+            <div class="module-row-left">
+              <div class="module-row-icon" style="background:rgba(107,63,160,0.2)">🎵</div>
+              <div class="module-row-info">
+                <div class="module-row-num">Módulo 02</div>
+                <div class="module-row-title">IA para gerar músicas completas</div>
+                <div class="module-row-meta">6 aulas · 1h 35min</div>
+              </div>
+            </div>
+            <div class="module-row-right">
+              <span class="module-badge module-badge--progress">Em andamento</span>
+              <div class="mini-bar"><div class="mini-bar-fill" style="width:10%"></div></div>
+            </div>
+          </div>
+
+          <div class="lessons-list hidden" id="lessons-2">
+            <div class="lesson-item current" onclick="openModal('Gerando sua primeira música no Suno', 'Módulo 02 — Aula 1')">
+              <span class="lesson-check current-dot">●</span>
+              <div class="lesson-info">
+                <div class="lesson-name">Gerando sua primeira música no Suno AI</div>
+                <div class="lesson-dur">20 min · Assistindo</div>
+              </div>
+              <span class="lesson-play-btn">▶</span>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info"><div class="lesson-name">Explorando o Udio para músicas diferentes</div><div class="lesson-dur">18 min</div></div>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info"><div class="lesson-name">Escolhendo o estilo e gênero certo</div><div class="lesson-dur">14 min</div></div>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info"><div class="lesson-name">Refinando e gerando variações da música</div><div class="lesson-dur">16 min</div></div>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info"><div class="lesson-name">Exportando o arquivo final de áudio</div><div class="lesson-dur">10 min</div></div>
+            </div>
+            <div class="lesson-item locked">
+              <span class="lesson-check">🔒</span>
+              <div class="lesson-info"><div class="lesson-name">Projeto prático: crie sua primeira faixa</div><div class="lesson-dur">17 min</div></div>
+            </div>
+          </div>
+
+          <!-- MÓDULO 03 -->
+          <div class="module-row module-row--locked" id="mod-3">
+            <div class="module-row-left">
+              <div class="module-row-icon" style="background:rgba(255,255,255,0.04)">📣</div>
+              <div class="module-row-info">
+                <div class="module-row-num">Módulo 03</div>
+                <div class="module-row-title">Facebook Ads para vender suas músicas</div>
+                <div class="module-row-meta">8 aulas · 2h 20min</div>
+              </div>
+            </div>
+            <div class="module-row-right">
+              <span class="module-badge module-badge--locked">🔒 Bloqueado</span>
+              <div class="mini-bar"><div class="mini-bar-fill" style="width:0%"></div></div>
+            </div>
+          </div>
+
+          <div class="lessons-list hidden" id="lessons-3">
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Configurando o Facebook Business Manager</div><div class="lesson-dur">22 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Criando sua primeira campanha do zero</div><div class="lesson-dur">25 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Definindo o público certo para músicas</div><div class="lesson-dur">18 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Criando criativos em vídeo com sua música</div><div class="lesson-dur">20 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Analisando os resultados no Ads Manager</div><div class="lesson-dur">16 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Otimizando campanhas para gastar menos</div><div class="lesson-dur">18 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Remarketing e lookalike audiences</div><div class="lesson-dur">15 min</div></div></div>
+            <div class="lesson-item locked"><span class="lesson-check">🔒</span><div class="lesson-info"><div class="lesson-name">Escalando suas campanhas vencedoras</div><div class="lesson-dur">26 min</div></div></div>
+          </div>
+
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </main>
+
+  <!-- MODAL DE AULA -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-video">
+        <div class="modal-play-icon">▶</div>
+        <p class="modal-video-label">Conecte seu player aqui (Vimeo / Panda Video)</p>
+      </div>
+      <div class="modal-module-tag" id="modal-module-tag">Módulo</div>
+      <h3 class="modal-title" id="modal-title">Título da Aula</h3>
+      <p class="modal-desc">Marque como concluída após assistir para desbloquear a próxima aula.</p>
+      <button class="btn-concluir" onclick="closeModal()">✓ Marcar como concluída</button>
+    </div>
+  </div>
+
+  <script src="/assets/js/dashboard.js"></script>
+</body>
+</html>
